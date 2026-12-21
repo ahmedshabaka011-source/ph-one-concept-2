@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palm Hills One · Gallery · Concept 2 · example</title>
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<header class="bar">
+  <a class="logo" href="index.html"><img src="img/logo-lockup-sand.png" alt="Palm Hills One: back to the presentation"></a>
+  <nav class="bar-nav" aria-label="Gallery">
+    <a href="#films">Films</a><a href="#renders">Renders</a>
+  </nav>
+  <div class="bar-end">
+    <a class="btn ghost" href="index.html#cg">&#8592; Presentation</a>
+    <a class="btn call" href="tel:19743">Call <span class="num">19743</span></a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- hero: the film plays muted inside a render cut on the sand diagonal -->
+  <section class="g-hero">
+    <div class="g-hero-copy">
+      <p class="kicker">Gallery</p>
+      <h1 class="title">Every hour<br>of the hill</h1>
+      <p class="statement">Renders and films of Palm Hills One, from first light to night.</p>
+      <p class="counts"><a href="#films"><b class="num" data-count="films">5</b> films</a><span aria-hidden="true">·</span><a href="#renders"><b class="num" data-count="renders">26</b> renders</a></p>
+      <button class="btn primary" type="button" data-film="30s">&#9654;&ensp;Watch the film</button>
+    </div>
+    <figure class="g-hero-film">
+      <video autoplay muted loop playsinline preload="auto" poster="gallery/film/30s-w.jpg" aria-label="Palm Hills One film, playing muted">
+        <source src="gallery/film/30s-t.mp4" type="video/mp4" media="(max-width: 700px) and (orientation: portrait)">
+        <source src="gallery/film/30s-w.mp4" type="video/mp4">
+      </video>
+      <i class="diag" aria-hidden="true"></i>
+    </figure>
+    <p class="disc">All renders are for visual purposes and may change as per design development</p>
+  </section>
+
+  <!-- films: one large screen, a playlist beside it -->
+  <section class="g-films" id="films">
+    <header class="g-head">
+      <p class="kicker"><span class="num">01</span> · Films</p>
+      <h2 class="title">Five short films</h2>
+    </header>
+    <div class="screen">
+      <div class="screen-frame">
+        <video class="preview" muted loop playsinline preload="metadata"></video>
+        <button class="play" type="button" aria-label="Play with sound"><span aria-hidden="true">&#9654;</span></button>
+        <div class="screen-cap"><h3 class="s-title"></h3><p class="s-line"></p></div>
+      </div>
+      <ol class="playlist" role="list"></ol>
+    </div>
+    <p class="disc">All renders are for visual purposes and may change as per design development</p>
+  </section>
+
+  <!-- renders: filter by place, or lay the day out from dawn to night -->
+  <section class="g-renders" id="renders">
+    <header class="g-head">
+      <p class="kicker"><span class="num">02</span> · Renders</p>
+      <h2 class="title">Twenty-six views</h2>
+    </header>
+    <div class="tools">
+      <div class="chips" role="group" aria-label="Show"></div>
+      <div class="order" role="group" aria-label="Order">
+        <button type="button" data-order="featured" aria-pressed="true">Featured</button>
+        <button type="button" data-order="day" aria-pressed="false">Dawn to night</button>
+      </div>
+    </div>
+    <div class="dayband" aria-hidden="true"><span>Dawn</span><span>Day</span><span>Golden hour</span><span>Dusk</span><span>Night</span></div>
+    <ul class="grid" role="list"></ul>
+    <p class="disc">All renders are for visual purposes and may change as per design development</p>
+  </section>
+
+  <footer class="g-foot">
+    <img src="img/logo-lockup-sand.png" alt="" width="128">
+    <div class="actions">
+      <a class="btn primary" href="tel:19743">Arrange your visit · <span class="num">19743</span></a>
+      <a class="btn" href="index.html#cg">Back to the presentation</a>
+    </div>
+  </footer>
+</main>
+
+<!-- render viewer -->
+<dialog class="lb" aria-label="Render viewer">
+  <figure class="lb-stage"><img alt=""></figure>
+  <div class="lb-cap"><p class="lb-title"></p><p class="lb-meta"></p><p class="lb-n num"></p></div>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous render">&#8592;</button>
+  <button class="lb-btn lb-next" type="button" aria-label="Next render">&#8594;</button>
+  <button class="lb-btn lb-close" type="button" aria-label="Close">&#10005;</button>
+  <ol class="lb-strip" role="list"></ol>
+  <p class="disc">All renders are for visual purposes and may change as per design development</p>
+</dialog>
+
+<!-- film player -->
+<dialog class="cinema" aria-label="Film player">
+  <video controls playsinline preload="auto"></video>
+  <div class="c-cap"><p class="c-title"></p><p class="c-n num"></p></div>
+  <button class="lb-btn c-prev" type="button" aria-label="Previous film">&#8592;</button>
+  <button class="lb-btn c-next" type="button" aria-label="Next film">&#8594;</button>
+  <button class="lb-btn c-close" type="button" aria-label="Close">&#10005;</button>
+  <p class="disc">All renders are for visual purposes and may change as per design development</p>
+</dialog>
+
+<p class="proto-tag">Concept 2 · example · EN</p>
+<script src="gallery.js"></script>
+</body>
+</html>
