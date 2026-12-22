@@ -90,7 +90,7 @@ home.onBeforeCompile = s => { Object.assign(s.uniforms, U, { uC: { value: HC } }
 
 // ---------- load ----------
 const base = 'explore/', bar = $('.load b'); let got = 0;
-const grab = async (f, t) => { const r = await fetch(base + f); if (!r.ok) throw new Error(f + ' ' + r.status); const d = await r[t](); bar.style.width = ++got * 25 + '%'; return d; };
+const grab = async (f, t) => { const r = await fetch(base + f + '?v=20261222b'); if (!r.ok) throw new Error(f + ' ' + r.status); const d = await r[t](); bar.style.width = ++got * 25 + '%'; return d; };
 let D, site, hb, tb;
 try { [D, site, hb, tb] = await Promise.all([grab('site.json', 'json'), grab('site.bin', 'arrayBuffer'), grab('homes.bin', 'arrayBuffer'), grab('trees.bin', 'arrayBuffer')]); }
 catch (e) { fail('The model did not load. Check your connection and reload the page.'); throw e; }
