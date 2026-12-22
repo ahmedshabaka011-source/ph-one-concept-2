@@ -343,3 +343,32 @@ a{color:inherit}
   .gal .title{font-size:clamp(38px,4.2vw,68px)}
   .gal::before{inset-inline-start:calc(var(--gutter) + 170px + (100% - var(--gutter) - 170px) * .4 + 8px)}
 }
+
+/* 08 explore: two doors on one sand diagonal; the one you point at opens wider */
+.xp{position:relative;height:100vh;min-height:640px;overflow:hidden;background:var(--sand);--cut:62%}
+.xp-door{position:absolute;inset:0;display:block;color:var(--cream);text-decoration:none;overflow:hidden;transition:clip-path .9s cubic-bezier(.2,.7,.2,1)}
+.xp-a{clip-path:polygon(0 0,calc(var(--cut) + 7% - 1px) 0,calc(var(--cut) - 7% - 1px) 100%,0 100%)}
+.xp-b{clip-path:polygon(calc(var(--cut) + 7% + 1px) 0,100% 0,100% 100%,calc(var(--cut) - 7% + 1px) 100%);background:#0A120E}
+.xp-door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.xp-a img{object-position:50% 50%}
+.xp-b img{inset:0 0 auto auto;width:62%;height:66%;object-position:80% 50%}
+.xp-door:hover img,.xp-door:focus-visible img{transform:scale(1.035)}
+.xp-door::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,18,14,.92),rgba(10,18,14,0) 62%)}
+.xp-in{position:absolute;z-index:2;inset-block-end:92px;display:grid;gap:16px;justify-items:start}
+.xp-a .xp-in{inset-inline-start:var(--gutter);max-width:min(520px,44vw)}
+.xp-b .xp-in{inset-inline-end:var(--gutter);width:min(330px,25vw)}
+.xp-in .title{display:block}.xp-b .title{font-size:clamp(30px,2.7vw,46px)}
+.xp-in .statement{margin:0}
+.xp>.disc{position:absolute;z-index:5;inset-block-end:28px;inset-inline-end:var(--gutter)}
+@supports selector(:has(a)){@media (hover:hover){.xp:has(.xp-a:hover){--cut:66%}.xp:has(.xp-b:hover){--cut:56%}}}
+@media (max-width:900px){
+  .xp{height:auto;min-height:0;display:grid;gap:2px;padding-block-end:0}
+  .xp-door{position:relative;inset:auto;height:88vh;clip-path:none}.xp-b img{width:100%;height:58%}
+  .xp-a .xp-in,.xp-b .xp-in{inset-inline:var(--gutter);width:auto;max-width:none;inset-block-end:64px}
+  .xp>.disc{inset-inline:var(--gutter);inset-block-end:18px}
+}
+@media (prefers-reduced-motion:reduce){.xp-door,.xp-door img{transition:none}}
+.xp-a .title{font-size:clamp(34px,3.2vw,56px)}
+@media (min-width:901px){.xp-a .xp-in{inset-block-end:84px;gap:12px}}
+
+@media (max-width:900px){.xp>.disc{inset-block-start:auto}.xp-door::after{background:linear-gradient(0deg,rgba(10,18,14,.95) 22%,rgba(10,18,14,.72) 50%,rgba(10,18,14,0) 78%)}}

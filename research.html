@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palm Hills One · Research · Concept 2 · example</title>
+<link rel="stylesheet" href="gallery.css"><link rel="stylesheet" href="research.css">
+</head>
+<body class="rs">
+<header class="bar">
+  <a class="logo" href="index.html"><img src="img/logo-lockup-sand.png" alt="Palm Hills One: back to the presentation"></a>
+  <nav class="bar-nav" aria-label="Research">
+    <a href="#land">Land</a><a href="#light">Light</a><a href="#roots">Roots</a><a href="#garden">Garden</a><a href="#market">Market</a>
+  </nav>
+  <div class="bar-end">
+    <a class="btn ghost" href="index.html">&#8592; Presentation</a>
+    <a class="btn" href="explore.html">Explore in 3D</a>
+  </div>
+</header>
+
+<!-- the page is a climb: the needle rises from the Nile valley to the highest plot as you scroll -->
+<aside class="alt" aria-hidden="true">
+  <div class="alt-track"><i class="alt-fill"></i><i class="alt-needle"><b class="num">22</b><small>m</small></i>
+    <span style="--m:22">Cairo</span><span style="--m:66">Pyramids</span><span style="--m:125">Middle plot</span><span style="--m:194">Highest plot</span></div>
+</aside>
+
+<main id="top">
+  <section class="st" data-alt="22" data-img="hill">
+    <figure class="st-img"><img src="research/img/hill.jpg" alt="Concept image: a carved limestone hill with villas on its terraces" fetchpriority="high"></figure>
+    <div class="st-copy">
+      <p class="kicker">The research</p>
+      <h1 class="title">Why<br>this hill</h1>
+      <p class="statement">Climb from the Nile valley to the highest plot. What we learned about the land, the light, the houses of old Cairo and the market is waiting on the way up.</p>
+      <p class="go"><a class="btn primary" href="#land">Start the climb</a></p>
+    </div>
+    <p class="disc">Concept images made with AI. Inspiration only, not the project.</p>
+  </section>
+
+  <section class="sec" id="land" data-alt="66">
+    <div class="sec-head reveal">
+      <h2 class="title">Level with<br>a pyramid</h2>
+      <p class="statement">The Great Pyramid first stood 147 m high on a plateau 66 m above the sea. The top of The Hill lies less than 20 m below that lost summit.<a class="src" href="#s2">2</a></p>
+    </div>
+    <figure class="walk reveal">
+      <svg viewBox="0 0 1200 430" role="img" aria-label="Section of the ground from the Nile valley past the Great Pyramid to The Hill"></svg>
+      <input type="range" min="0" max="1000" value="0" aria-label="Walk from the Nile valley to The Hill">
+      <figcaption><span class="walk-read"><b class="num" data-w="m">24</b> m above the sea</span><span class="walk-km"><b class="num" data-w="km">0.0</b> km from the Nile valley</span><span class="walk-at" data-w="at">The Nile valley</span>
+        <em>Drag the line to walk. Heights are drawn 28 times larger than distances.<a class="src" href="#s1">1</a></em></figcaption>
+    </figure>
+  </section>
+
+  <section class="sec plots" data-alt="125">
+    <div class="sec-head reveal">
+      <h2 class="title">573 plots,<br>one slope</h2>
+      <p class="statement">Every dot is a plot, set at the height of today&rsquo;s ground above the sea. It climbs about 100 m from the lowest plot to the highest, and the ten Special Designs sit near the top. The finished streets will be gentler.<a class="src" href="#s1">1</a></p>
+    </div>
+    <div class="chips reveal" role="group" aria-label="Home family"></div>
+    <figure class="swarm reveal"><svg role="img" aria-label="573 plots by height above sea level"></svg><p class="tip" hidden></p></figure>
+    <p class="swarm-read reveal" aria-live="polite"></p>
+  </section>
+
+  <section class="sky" id="light" data-alt="140">
+    <div class="sky-bg" aria-hidden="true"></div>
+    <div class="sky-in">
+      <div class="sky-copy reveal">
+        <h2 class="title">A year<br>of light</h2>
+        <p class="statement">Pick a day and watch the sun cross The Hill. In June it climbs almost overhead, so deep arches and overhangs matter. In December it stays low and reaches far into a room.<a class="src" href="#s3">3</a></p>
+        <dl class="sky-facts">
+          <div><dt>Sunrise</dt><dd class="num" data-k="rise"></dd></div><div><dt>Sunset</dt><dd class="num" data-k="set"></dd></div>
+          <div><dt>Daylight</dt><dd class="num" data-k="len"></dd></div><div><dt>Highest sun</dt><dd class="num" data-k="alt"></dd></div>
+          <div><dt>Usual high</dt><dd class="num" data-k="hi"></dd></div><div><dt>Usual low</dt><dd class="num" data-k="lo"></dd></div>
+        </dl>
+        <p class="small">Clock times, with Egyptian summer time. Temperatures are monthly averages from a climate model.<a class="src" href="#s4">4</a> The wind comes mostly from the north, from late February to mid December.<a class="src" href="#s5">5</a></p>
+      </div>
+      <figure class="dome"><svg viewBox="0 0 700 430" role="img" aria-label="Path of the sun on the chosen day"></svg>
+        <div class="dome-ctl"><label><span data-k="day"></span><input type="range" min="1" max="365" value="172" data-in="day" aria-label="Day of the year"></label>
+          <label><span data-k="time"></span><input type="range" min="0" max="1000" value="620" data-in="time" aria-label="Time of day"></label>
+          <button class="btn" type="button" data-play-sky>&#9654;&ensp;Play the day</button></div></figure>
+    </div>
+  </section>
+
+  <!-- the cabinet: four ideas of the old Cairo house; the pointer is the lamp -->
+  <section class="cab" id="roots" data-alt="155">
+    <div class="cab-stage"></div>
+    <div class="cab-copy">
+      <h2 class="title"></h2>
+      <p class="statement"></p>
+      <p class="borrow"><b>For a home today</b><span></span></p>
+    </div>
+    <div class="cab-tabs" role="tablist" aria-label="Four ideas from old Cairo houses"></div>
+    <p class="disc">Concept images made with AI. Inspiration only, not the project. Move the lamp with your pointer.</p>
+  </section>
+
+  <section class="st pin-st" data-alt="165">
+    <figure class="st-img"><img src="research/img/plateau.jpg" alt="Concept image: a carved relief of the plateau, the pyramids and the Nile" loading="lazy"><span class="hots"></span></figure>
+    <div class="st-copy reveal">
+      <h2 class="title">Old<br>neighbours</h2>
+      <p class="statement">The pyramid fields from Giza to Dahshur are one World Heritage site.<a class="src" href="#s11">11</a> The nearest pyramids stand about 10 km from The Hill in a straight line.<a class="src" href="#s20">20</a></p>
+      <ul class="near">
+        <li><b class="num">10.1 km</b><span>Giza pyramids<small>The Great Pyramid was the tallest structure on earth for over 3,700 years<a class="src" href="#s2">2</a></small></span></li>
+        <li><b class="num">8.2 km</b><span>Grand Egyptian Museum<small>About 5.2 million visitors in its first year<a class="src" href="#s13">13</a></small></span></li>
+        <li><b>Dahshur</b><span>The Bent Pyramid<small>Its slope turns from 54° to 43° partway up<a class="src" href="#s12">12</a></small></span></li>
+      </ul>
+    </div>
+    <p class="disc">Concept image made with AI. Not to scale, not a view from the project.</p>
+  </section>
+
+  <section class="st gar" id="garden" data-alt="178">
+    <figure class="st-img"><img src="research/img/garden.jpg" alt="Concept image: a stepped stone garden planted in miniature" loading="lazy"></figure>
+    <div class="st-copy reveal">
+      <h2 class="title">Ten plants<br>for a dry hill</h2>
+      <p class="statement">About 25 mm of rain falls here in a year,<a class="src" href="#s4">4</a> so the garden has to choose well. Touch a petal.</p>
+      <div class="wheel"><svg viewBox="-170 -170 340 340" role="group" aria-label="Ten plants by flower colour"></svg>
+        <p class="wheel-read" aria-live="polite"><b></b><span></span></p></div>
+      <p class="small">A study, not the planting plan of the project.<a class="src" href="#s14">14</a></p>
+    </div>
+    <p class="disc">Concept image made with AI. Inspiration only, not the project.</p>
+  </section>
+
+  <section class="sec mk" id="market" data-alt="186">
+    <div class="mk-img reveal"><img src="research/img/footprint.jpg" alt="Concept image: a few villas on a wide green slab" loading="lazy"><p><b class="num">15%</b> of the land is built, about one part in seven. The rest stays open.<a class="src" href="#s19">19</a><small>Reported. The developer still has to confirm it. Concept image made with AI.</small></p></div>
+    <div class="sec-head reveal">
+      <h2 class="title">The market,<br>plainly</h2>
+      <p class="statement">In 6th of October, rents are keeping up with inflation. Sale prices are not. Both facts belong in the same picture.</p>
+    </div>
+    <div class="mk-grid">
+      <figure class="bars reveal" aria-label="Change over one year, in percent">
+        <figcaption>Change over one year</figcaption>
+        <div class="bar-row" style="--v:15"><span>Rents<a class="src" href="#s15">15</a></span><i></i><b class="num">+15.0%</b></div>
+        <div class="bar-row mute" style="--v:14.3"><span>Inflation<a class="src" href="#s16">16</a></span><i></i><b class="num">+14.3%</b></div>
+        <div class="bar-row" style="--v:3.6"><span>Sale prices<a class="src" href="#s15">15</a></span><i></i><b class="num">+3.6%</b></div>
+        <p class="small">Rents and prices: 6th of October, third quarter of 2026. Inflation: Egyptian cities, November 2026.</p>
+      </figure>
+      <figure class="coins reveal" aria-label="Money sent home by Egyptians abroad">
+        <figcaption>Money sent home by Egyptians abroad, January to October</figcaption>
+        <div class="coin-pair"><div style="--d:33.9"><i></i><b class="num">$33.9 bn</b><span>2025</span></div><div class="now" style="--d:42.5"><i></i><b class="num">$42.5 bn</b><span>2026</span></div></div>
+        <p class="small">All of Egypt, for every purpose, not only homes.<a class="src" href="#s17">17</a></p>
+      </figure>
+      <div class="rail reveal">
+        <h3>The monorail is close, not open</h3>
+        <p>The West Nile line will run 43.8 km with 13 stations, one of them in Sheikh Zayed. In December 2026 it was testing without passengers.<a class="src" href="#s18">18</a></p>
+        <div class="rail-line" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="st end" data-alt="194">
+    <figure class="st-img"><img src="research/img/night.jpg" alt="Concept image: stone villas glowing at night beside a still pool" loading="lazy"></figure>
+    <div class="st-copy reveal">
+      <h2 class="title">You are<br>at the top</h2>
+      <p class="statement">194 m above the sea, and the whole community below you. Now walk it for yourself.</p>
+      <p class="go"><a class="btn primary" href="explore.html">Explore The Hill in 3D</a><a class="btn" href="index.html">The presentation</a></p>
+    </div>
+    <p class="disc">Concept image made with AI. Inspiration only, not the project.</p>
+  </section>
+
+  <section class="sources" id="sources" data-alt="194">
+    <h2>Sources</h2>
+    <p class="key"><span><b class="g C">C</b> Confirmed by the original source</span><span><b class="g R">R</b> Reported by others</span><span><b class="g M">M</b> Measured or calculated by us</span></p>
+    <ol></ol>
+    <p class="small">All pages read on 22 December 2026.</p>
+  </section>
+</main>
+<div class="proto-tag">Concept 2 · example · EN</div>
+<script src="research-data.js"></script><script src="research.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palm Hills One · Explore in 3D · Concept 2 · example</title>
+<link rel="stylesheet" href="gallery.css"><link rel="stylesheet" href="explore.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+</head>
+<body class="ex">
+<canvas id="c" tabindex="0" aria-label="3D model of Palm Hills One. Drag to turn, scroll to come closer, click a home for its details."></canvas>
+<div class="pins" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="logo" href="index.html"><img src="img/logo-lockup-sand.png" alt="Palm Hills One: back to the presentation"></a>
+  <div class="bar-end">
+    <a class="btn ghost" href="index.html">&#8592; Presentation</a>
+    <a class="btn ghost" href="research.html">Research</a>
+    <a class="btn call" href="tel:19743">Call <span class="num">19743</span></a>
+  </div>
+</header>
+
+<section class="find" aria-label="Find a home">
+  <h1>The Hill, in your hands</h1>
+  <p class="lead">Drag to turn. Scroll to come closer. Click any home.</p>
+  <div class="types" role="group" aria-label="Home types"></div>
+</section>
+
+<nav class="views" aria-label="Views"></nav>
+
+<section class="hour" aria-label="Time of day">
+  <div class="hour-row"><b class="num clock">17:10</b><span class="when">Golden hour</span>
+    <button class="tool" type="button" data-play aria-pressed="false">Play the day</button>
+    <button class="tool" type="button" data-contour aria-pressed="false">Height lines</button></div>
+  <input type="range" min="0" max="1000" value="760" aria-label="Time of day, from before sunrise to night">
+</section>
+
+<aside class="card" hidden aria-live="polite">
+  <button class="card-x" type="button" aria-label="Close">&times;</button>
+  <img alt="">
+  <div class="card-in">
+    <h2></h2><p class="card-line"></p>
+    <dl></dl>
+    <div class="card-act"><button class="btn primary" type="button" data-near>Come closer</button><button class="btn" type="button" data-next>Next one</button></div>
+    <p class="disc"></p>
+  </div>
+</aside>
+
+<p class="legal">Simplified model. Homes, streets and slopes follow the project masterplan and may change. Trees, water and colours are illustrative.</p>
+<div class="load"><p>Carving the hill</p><i><b></b></i></div>
+<noscript><p class="fail">This page needs JavaScript to show the 3D model.</p></noscript>
+<script type="module" src="explore.js"></script>
+</body>
+</html>
