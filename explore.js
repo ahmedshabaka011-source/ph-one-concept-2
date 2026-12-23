@@ -108,7 +108,7 @@ const home = skin(new THREE.MeshStandardMaterial({ roughness: .8, side: THREE.Do
 // ---------- load ----------
 const base = 'explore/', bar = $('.load b'), VER = ''; let got = 0;
 const step = d => { bar.style.width = ++got / 11 * 100 + '%'; return d; };
-const grab = async (f, t) => { const r = await fetch(base + f + '?v=20261223a'); if (!r.ok) throw new Error(f + ' ' + r.status); return step(await r[t]()); };
+const grab = async (f, t) => { const r = await fetch(base + f + '?v=20261223c'); if (!r.ok) throw new Error(f + ' ' + r.status); return step(await r[t]()); };
 const pic = async f => createImageBitmap(await grab(f, 'blob'), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
 const pixels = b => { const c = new OffscreenCanvas(b.width, b.height), x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(b, 0, 0); return x.getImageData(0, 0, b.width, b.height).data; };
 let D, site, hb, tb, iC, iL, iW, iP, iA, cb, CR;
