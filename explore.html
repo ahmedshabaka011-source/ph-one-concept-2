@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Palm Hills One · Explore in 3D · Concept 2 · example</title>
-<link rel="stylesheet" href="gallery.css?v=20261222b"><link rel="stylesheet" href="explore.css?v=20261222b">
+<link rel="stylesheet" href="gallery.css?v=20261223a"><link rel="stylesheet" href="explore.css?v=20261223a">
 <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
 </head>
 <body class="ex">
@@ -22,6 +22,7 @@
 <section class="find" aria-label="Find a home">
   <h1>The Hill, in your hands</h1>
   <p class="lead">Drag to turn. Scroll to come closer. Click any home.</p>
+  <div class="go"><button class="btn primary" type="button" data-tour aria-pressed="false"><span>Take the tour</span></button><button class="btn" type="button" data-walk aria-pressed="false">Walk the streets</button></div>
   <div class="types" role="group" aria-label="Home types"></div>
 </section>
 
@@ -45,9 +46,15 @@
   </div>
 </aside>
 
-<p class="legal">Simplified model. Homes, streets and slopes follow the project masterplan and may change. Trees, water and colours are illustrative.</p>
+<div class="caption" hidden aria-live="polite"><b></b><p></p><span><i></i></span></div>
+<section class="walkbox" hidden aria-label="Walking">
+  <p><span class="mouse">Drag to look around. Arrow keys or W A S D to walk, Shift to go faster. Click the road to go there.</span><span class="touch">Drag to look around. Tap the road, or hold the arrows, to walk.</span></p>
+  <div class="pad"><button type="button" data-move="l" aria-label="Turn left">&#8630;</button><button type="button" data-move="f" aria-label="Walk forward">&#8593;</button><button type="button" data-move="b" aria-label="Walk back">&#8595;</button><button type="button" data-move="r" aria-label="Turn right">&#8631;</button></div>
+  <button class="btn primary" type="button" data-leave>Back to the hill</button>
+</section>
+<p class="legal">Simplified model. Homes, streets and slopes follow the project masterplan and may change. Planting, water, pools, cars, lamps, colours, sky and surroundings are illustrative.</p>
 <div class="load"><p>Carving the hill</p><i><b></b></i></div>
 <noscript><p class="fail">This page needs JavaScript to show the 3D model.</p></noscript>
-<script type="module" src="explore.js?v=20261222b"></script>
+<script type="module" src="explore.js?v=20261223a"></script>
 </body>
 </html>
